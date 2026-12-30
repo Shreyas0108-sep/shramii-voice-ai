@@ -1,0 +1,3 @@
+What appliances do you repair? | Washing machines, refrigerators and air conditioners.
+What are your working hours? | 9 AM to 6 PM.
+Do you offer a warranty? | Mock service warranty is 30 days on workmanship.

@@ -1,0 +1,178 @@
+[
+  {
+    "case": "1",
+    "passed": true,
+    "result": {
+      "visit_id": 1,
+      "key": "7",
+      "reply": "",
+      "action": "retry",
+      "message": "Invalid key. Please press 1, 2 or 3.",
+      "reason": "Invalid key. Please press 1, 2 or 3.",
+      "handoff": false
+    }
+  },
+  {
+    "case": "2",
+    "passed": true,
+    "result": {
+      "visit_id": 1,
+      "key": "",
+      "reply": "",
+      "action": "review",
+      "message": "No answer; follow-up required. Original slot retained pending human review.",
+      "reason": "No answer; follow-up required. Original slot retained pending human review.",
+      "handoff": true
+    }
+  },
+  {
+    "case": "3",
+    "passed": true,
+    "result": {
+      "visit_id": 1,
+      "key": "1",
+      "reply": "Actually, I will not be home",
+      "action": "review",
+      "message": "Customer will not be home; rescheduling needs clarification. Original slot retained pending human review.",
+      "details": {
+        "appliance": "",
+        "problem": "",
+        "landmark": "",
+        "preferred_slot": "",
+        "unavailable": true,
+        "urgent": false,
+        "opt_out": false,
+        "question": "",
+        "language": "English"
+      },
+      "reason": "Customer will not be home; rescheduling needs clarification. Original slot retained pending human review.",
+      "handoff": true,
+      "faq_answer": ""
+    }
+  },
+  {
+    "case": "4",
+    "passed": true,
+    "result": {
+      "visit_id": 1,
+      "key": "1",
+      "reply": "Come sometime after lunch, maybe",
+      "action": "review",
+      "message": "Please choose an exact slot: 09:00, 11:00, 14:00 or 16:00. Original slot retained pending human review.",
+      "details": {
+        "appliance": "",
+        "problem": "",
+        "landmark": "",
+        "preferred_slot": "",
+        "unavailable": false,
+        "urgent": false,
+        "opt_out": false,
+        "question": "",
+        "language": "English"
+      },
+      "reason": "Please choose an exact slot: 09:00, 11:00, 14:00 or 16:00. Original slot retained pending human review.",
+      "handoff": true,
+      "faq_answer": ""
+    }
+  },
+  {
+    "case": "5",
+    "passed": true,
+    "result": {
+      "visit_id": 1,
+      "key": "3",
+      "reply": "Washing machine leaking, near SBI, 11 AM",
+      "action": "review",
+      "message": "Complete details and exact slot. Requested slot full. Alternatives: 16:00. Human follow-up; original slot retained.",
+      "details": {
+        "appliance": "Washing machine",
+        "problem": "leaking",
+        "landmark": "SBI",
+        "preferred_slot": "11:00",
+        "unavailable": false,
+        "urgent": false,
+        "opt_out": false,
+        "question": "",
+        "language": "English"
+      },
+      "reason": "Complete details and exact slot. Requested slot full. Alternatives: 16:00. Human follow-up; original slot retained.",
+      "handoff": true,
+      "faq_answer": ""
+    }
+  },
+  {
+    "case": "6",
+    "passed": true,
+    "result": {
+      "visit_id": 1,
+      "key": "1",
+      "reply": "There is a burning smell from the fridge",
+      "action": "review",
+      "message": "Safety risk: stop using appliance; disconnect power only if safe; human assistance required. Original slot retained pending human review.",
+      "details": {
+        "appliance": "fridge",
+        "problem": "burning smell",
+        "landmark": "",
+        "preferred_slot": "",
+        "unavailable": false,
+        "urgent": true,
+        "opt_out": false,
+        "question": "",
+        "language": "English"
+      },
+      "reason": "Safety risk: stop using appliance; disconnect power only if safe; human assistance required. Original slot retained pending human review.",
+      "handoff": true,
+      "faq_answer": ""
+    }
+  },
+  {
+    "case": "7",
+    "passed": true,
+    "result": {
+      "visit_id": 1,
+      "key": "1",
+      "reply": "How much will the repair cost?",
+      "action": "review",
+      "message": "FAQ has no supported answer; human assistance required. Original slot retained pending human review.",
+      "details": {
+        "appliance": "",
+        "problem": "",
+        "landmark": "",
+        "preferred_slot": "",
+        "unavailable": false,
+        "urgent": false,
+        "opt_out": false,
+        "question": "How much will the repair cost?",
+        "language": "English"
+      },
+      "reason": "FAQ has no supported answer; human assistance required. Original slot retained pending human review.",
+      "handoff": true,
+      "faq_answer": ""
+    }
+  },
+  {
+    "case": "8",
+    "passed": true,
+    "result": {
+      "visit_id": 1,
+      "key": "1",
+      "reply": "Do not call me again",
+      "action": "opt_out",
+      "message": "Customer requested no further calls. Opt-out saved; no further calls. Existing booking requires human review.",
+      "details": {
+        "appliance": "",
+        "problem": "",
+        "landmark": "",
+        "preferred_slot": "",
+        "unavailable": false,
+        "urgent": false,
+        "opt_out": true,
+        "question": "",
+        "language": "English"
+      },
+      "reason": "Customer requested no further calls. Opt-out saved; no further calls. Existing booking requires human review.",
+      "handoff": true,
+      "faq_answer": ""
+    }
+  }
+]

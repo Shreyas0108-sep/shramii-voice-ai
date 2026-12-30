@@ -1,0 +1,6 @@
+# Booking platform integration (proposed, not implemented)
+The booking platform sends tomorrow's visits to an orchestration service using POST /campaigns. A telephony provider would initiate consented calls; signed POST /webhooks/call-events receives DTMF, no-answer and transcript events. A worker invokes the LangGraph workflow. GET /schedule returns technician assignments; GET /handoffs returns unresolved cases. POST /handoffs/{id}/resolve allows an authorized human to resolve a case.
+
+Booking platform → campaign API → telephony provider → signed webhook → durable queue → LangGraph → PostgreSQL + MongoDB → schedule API / human queue.
+
+PostgreSQL tables: customers, technicians, visits, waiting_list, call_responses; final_schedule view. Unique partial indexes prevent double booking. MongoDB calls collection stores transcripts, extracted fields and decisions. In production use event IDs for idempotency, a transactional outbox for reliable cross-database delivery, retry transient errors with backoff, dead-letter failed events, and alert operators. Never retry opted-out customers. Authenticate APIs, validate webhook signatures, encrypt personal data, restrict access and define retention. Current prototype uses only mock data and synchronous calls; these production controls are design proposals.
